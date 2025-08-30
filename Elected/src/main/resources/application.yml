@@ -1,0 +1,77 @@
+#server:
+#    port: 8080
+#
+#spring:
+#    datasource:
+#        url: jdbc:postgresql://localhost:5432/Elected
+#        username: postgres
+#        password: 123
+#        driver-class-name: org.postgresql.Driver
+#
+#    jpa:
+#        hibernate:
+#            ddl-auto: update
+#        show-sql: true
+#        open-in-view: false
+#        properties:
+#            hibernate:
+#                dialect: org.hibernate.dialect.PostgreSQLDialect
+#
+#    thymeleaf:
+#        check-template-location: false
+#
+#app:
+#    jwt:
+#        secret: "q9w6iM3vyaC9PeCMGAlabFYZa8CFzJ6eUskLDNc0AYP+mVRzXuhE3K+M+HwYo6lv5bGRZ4YZ7AHH5R3LVXWMMbA=="
+#        expiration-in-ms: 86400000       # 24 hours
+#        refresh-expiration-in-ms: 604800000 # 7 days
+#
+#logging:
+#    level:
+#        org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer: error
+
+server:
+    port: 8080
+
+spring:
+    datasource:
+        url: jdbc:postgresql://localhost:5432/Elected
+        username: postgres
+        password: 123
+        driver-class-name: org.postgresql.Driver
+
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+        open-in-view: false
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.PostgreSQLDialect
+                transaction:
+                    jta:
+                        platform: org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform
+
+    thymeleaf:
+        check-template-location: false
+
+app:
+    jwt:
+        secret: "q9w6iM3vyaC9PeCMGAlabFYZa8CFzJ6eUskLDNc0AYP+mVRzXuhE3K+M+HwYo6lv5bGRZ4YZ7AHH5R3LVXWMMbA=="
+        expiration-in-ms: 86400000          # 24 hours
+        refresh-expiration-in-ms: 604800000 # 7 days
+
+logging:
+    level:
+        org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer: error
+
+
+
+
+
+#jpa: hibernate:
+#ddl-auto: update
+#show-sql: true
+#properties:
+#hibernate:
+#format_sql: true

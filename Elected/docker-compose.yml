@@ -1,0 +1,21 @@
+version: "3.8"
+services:
+  postgres:
+    container_name: Postgres_Election_App
+    image: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: boss
+      POSTGRES_PASSWORD: root
+      POSTGRES_DB: boss
+    ports:
+      - "5433:5432"
+  pgadmin:
+    container_name: Pgadmin4_Election_App
+    image: dpage/pgadmin4
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ilyas@ilyas.com
+      PGADMIN_DEFAULT_PASSWORD: root
+    ports:
+      - "5050:80"

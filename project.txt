@@ -1,0 +1,142 @@
+project voting system  apply you  this rules Objective: 
+The final project aims to demonstrate the students' understanding and application of 
+the concepts learned throughout the course.
+ Each student will design and implement a full-stack 
+web application using Spring Boot for the backend and a suitable frontend technology. 
+Project Overview 
+Students are required to develop a web application that includes the following key components: 
+1. Backend Development: Utilize Spring Boot to create RESTful services. 
+2. Frontend Development: Design and implement a user-friendly interface using React 
+framework 
+3. Database Integration: Use PostgreSQL for data persistence. 
+4. Authentication and Authorization: Implement user authentication and role-based 
+access control. 
+Detailed Requirements 
+1. Project Proposal 
+o Each student must submit a brief project proposal outlining their project idea, 
+objectives, and main features. 
+2. Backend Development 
+o Spring Boot Setup: Initialize a Spring Boot project with the necessary 
+dependencies. 
+o Entities and Relationships: Define entities and relationships according to the 
+application’s requirements. 
+o Repository Layer: Create repositories to handle CRUD operations. 
+o Service Layer: Implement business logic in service classes. 
+o Controller Layer: Develop RESTful APIs to handle client requests. 
+o Data Validation: Ensure proper data validation using annotations. 
+3. Frontend Development 
+o Responsive Design: The application must be responsive and accessible on 
+different devices (desktops, tablets, and mobile phones). 
+o User Interface: Create a clean, intuitive, and user-friendly interface. 
+o Forms and Validation: Implement forms for data input with appropriate 
+validation. 
+o Data Display: Display data fetched from the backend using dynamic content 
+rendering. 
+4. Database Integration 
+o Database Design: Design the PostgreSQL database schema based on the 
+application's requirements. 
+o Database Connection: Configure the Spring Boot application to connect to the 
+PostgreSQL database. 
+o Data Persistence: Implement data persistence operations (CRUD) using Spring 
+Data JPA. 
+5. Authentication and Authorization 
+o User Authentication: Implement user registration and login functionality. 
+o Role-Based Access Control: Define roles (e.g., admin, user) and restrict access 
+to certain parts of the application based on user roles. to be have dashboard
+Voting System – Full Project Plan (With Dashboard)
+Objective
+To develop a secure and user-friendly voting system using Spring Boot (backend),
+ React (frontend), and PostgreSQL (database), showcasing REST APIs, role-based access, and responsive design.
+Project Proposal (Submit to Instructor)
+Title: Online Voting System
+Objective: Build a full-stack web application to manage online 
+elections with secure voting, admin controls, and real-time stats.
+Main Features:
+User registration and login
+Role-based dashboard (admin/user)
+Create and manage polls (admin)
+Vote in active polls (user)
+Display stats: total voters, polls, votes cast
+ Backend Development (Spring Boot)
+ Setup:
+Spring Boot app with dependencies: Web, JPA, PostgreSQL, Security, Validation
+ Entities:
+User – (id, name, email, password, role)
+Poll – (id, title, description, status, createdBy)
+Candidate – (id, name, poll_id)
+Vote – (id, voter_id, candidate_id, poll_id)
+Repository Layer:
+Interfaces: UserRepository, PollRepository, VoteRepository, CandidateRepository
+Service Layer:
+UserService, PollService, VoteService – business logic and validations
+Controller Layer:
+REST APIs for /auth, /polls, /votes, /dashboard
+Data Validation:
+Use @NotNull, @Email, @Size, and custom error responses
+Frontend Development (React)
+Pages & Components:
+Login/Register
+Admin Dashboard: Create Polls, View Stats, View Voters
+User Dashboard: View Active Polls, Vote, View Results
+Navigation Sidebar like your screenshot (Dashboard, Create Poll, View Polls)
+ Dynamic Content:
+Fetch backend data using Axios
+Render statistics, poll lists, and voting options
+Validation:
+Use Formic + Yup or native HTML5 validation
+ Responsiveness:
+Tailwind CSS or 
+ PostgreSQL Database Integration
+Schema Design:  Tables: users, polls, votes, candidates
+Relationships:
+One-to-many: Poll → Candidate
+One-to-one: User → Vote
+Configuration:
+application.properties:
+spring.datasource.url=jdbc:postgresql://localhost:5432/voting_db
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+ Persistence:
+CRUD operations via Spring Data JPA
+ Authentication & Authorization
+ User AUTH:
+Register/Login using Spring Security + JWT
+Store passwords securely with BCrypt
+ Role-Based Access:
+Roles: ADMIN, USER
+Secure endpoints:
+Admin: Create polls, dashboard stats
+User: Vote, view poll results
+ Dashboard Integration (from Image)
+Features to build:
+Total Polls, Voters, Votes Cast
+Poll Status Bars (Active/Closed)
+“New Poll” Button
+Sidebar navigation (Dashboard, View Polls, Settings)
+Technologies:
+React Hooks for data fetch
+Axios calls to Spring Boot /dashboard/summary
+Styled with CSS/Tailwind for clean layout
+Final Deliverables
+Full Source Code (Spring Boot + React)
+PostgreSQL Schema
+Screenshots (Dashboard, Polls, Login)
+give step by step of code
+Features
+User registration and login
+Secure authentication and authorization
+Creating and managing voting events
+Casting votes for candidates or options
+Real-time vote counting and result display
+Admin dashboard for managing users and voting events
+Secure data storage and privacy protection
+Usage
+Access the application by visiting http://localhost:8080 in your web browser.
+Register a new user account or log in with existing credentials.
+Create a voting event or participate in existing ones.
+Cast your vote and view the real-time results.
+A complete project, give it all its parts, frontend, react, backend, spring boot and
+ PostgreSQL, based on rules, looking at how to build it, it should have home management and 
+components, pages, forms, logout, without asking me anything, 
+give it to me by code and images how to become the website.
